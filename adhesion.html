@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rejoignez l'association Les Ailes Bleues en tant que membre ou bénévole. Formulaire d'adhésion simple et rapide.">
+    <title>Rejoindre l'association | Les Ailes Bleues</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="https://cdn.helloasso.com/img/photos/adhesions/croppedimage-82db480dd5094182ae85bdc3c0637ba8.png?resize=fill:200:80" alt="Logo Les Ailes Bleues">
+                    <div class="logo-text">
+                        Les Ailes Bleues
+                        <span>Ensemble, autrement</span>
+                    </div>
+                </a>
+                
+                <button class="nav-toggle" aria-label="Menu de navigation" aria-expanded="false" onclick="document.querySelector('.nav-menu').classList.toggle('active'); this.classList.toggle('active'); this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') === 'false' ? 'true' : 'false')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="association.html">L'Association</a></li>
+                        <li><a href="actions.html">Nos Actions</a></li>
+                        <li><a href="temoignages.html">Témoignages</a></li>
+                        <li><a href="adhesion.html" class="active">Rejoindre</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Fil d'Ariane">
+                <a href="index.html">Accueil</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">Rejoindre</span>
+            </nav>
+            <h1>Rejoindre Les Ailes Bleues</h1>
+            <p class="lead">
+                Devenez membre de notre association et participez à notre belle aventure humaine.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Types d'adhésion -->
+        <section class="section">
+            <div class="container">
+                <div class="intro-section">
+                    <h2>Choisissez votre engagement</h2>
+                    <p class="lead">
+                        Plusieurs façons de nous rejoindre selon vos envies et disponibilités.
+                    </p>
+                </div>
+                
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>👨‍👩‍👧 Adhésion Famille</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--bleu-profond);">30€ <span style="font-size: 1rem; font-weight: 400;">/an</span></p>
+                        <p>Pour les familles concernées par l'autisme souhaitant bénéficier de nos activités et services.</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                            <li>Accès aux activités enfants</li>
+                            <li>Groupes de parole parents</li>
+                            <li>Ateliers formations</li>
+                            <li>Centre de ressources</li>
+                            <li>Tarifs préférentiels sorties</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>💪 Adhésion Bénévole</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--bleu-profond);">15€ <span style="font-size: 1rem; font-weight: 400;">/an</span></p>
+                        <p>Pour ceux qui souhaitent donner de leur temps et s'engager activement.</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                            <li>Formation initiale offerte</li>
+                            <li>Accompagnement des activités</li>
+                            <li>Moments de convivialité</li>
+                            <li>Certificat de bénévolat</li>
+                            <li>Assurance incluse</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>❤️ Adhésion Soutien</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: var(--bleu-profond);">50€+ <span style="font-size: 1rem; font-weight: 400;">/an</span></p>
+                        <p>Pour soutenir financièrement l'association sans forcément participer aux activités.</p>
+                        <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                            <li>Reçu fiscal (66% déductible)</li>
+                            <li>Newsletter trimestrielle</li>
+                            <li>Invitation événements</li>
+                            <li>Rapport d'activité annuel</li>
+                            <li>Droit de vote en AG</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulaire d'adhésion -->
+        <section class="section section-alt" id="formulaire">
+            <div class="container">
+                <div class="intro-section">
+                    <h2>Formulaire d'adhésion</h2>
+                    <p class="lead">
+                        Remplissez ce formulaire pour nous rejoindre. 
+                        Nous vous recontacterons dans les 48h.
+                    </p>
+                </div>
+                
+                <div class="form-container">
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="adhesion-type">Type d'adhésion *</label>
+                            <select id="adhesion-type" name="type" required>
+                                <option value="">Choisissez...</option>
+                                <option value="famille">Adhésion Famille (30€/an)</option>
+                                <option value="benevole">Adhésion Bénévole (15€/an)</option>
+                                <option value="soutien">Adhésion Soutien (50€+/an)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="prenom">Prénom *</label>
+                                <input type="text" id="prenom" name="prenom" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="nom">Nom *</label>
+                                <input type="text" id="nom" name="nom" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="adresse">Adresse postale</label>
+                            <input type="text" id="adresse" name="adresse">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cp">Code postal</label>
+                                <input type="text" id="cp" name="cp" pattern="[0-9]{5}">
+                            </div>
+                            <div class="form-group">
+                                <label for="ville">Ville</label>
+                                <input type="text" id="ville" name="ville">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="enfants">Nombre d'enfants concernés</label>
+                            <select id="enfants" name="enfants">
+                                <option value="0">Non concerné</option>
+                                <option value="1">1 enfant</option>
+                                <option value="2">2 enfants</option>
+                                <option value="3">3 enfants ou plus</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Présentez-vous en quelques mots</label>
+                            <textarea id="message" name="message" placeholder="Parlez-nous de vous, de vos motivations, de vos attentes..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="newsletter" value="oui">
+                                Je souhaite recevoir la newsletter
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="rgpd" required>
+                                J'accepte que mes données soient utilisées pour le traitement de ma demande *
+                            </label>
+                            <small>Conformément au RGPD, vos données ne seront jamais partagées avec des tiers.</small>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Envoyer ma demande d'adhésion
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Bénévoles -->
+        <section class="section" id="benevole">
+            <div class="container">
+                <div class="intro-section">
+                    <h2>Devenir bénévole</h2>
+                    <p class="lead">
+                        Vous avez du temps à offrir et l'envie de vous engager ? 
+                        Nos équipes ont besoin de vous !
+                    </p>
+                </div>
+                
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>🎨 Animation d'ateliers</h3>
+                        <p>Accompagner les enfants lors des ateliers créatifs ou sensoriels. Formation assurée.</p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>🚗 Accompagnement sorties</h3>
+                        <p>Participer aux sorties nature et culturelles pour renforcer l'encadrement.</p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>📋 Aide administrative</h3>
+                        <p>Soutenir l'équipe dans la gestion quotidienne : accueil, inscriptions, communication.</p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>📸 Communication</h3>
+                        <p>Photos, réseaux sociaux, newsletter... Faites rayonner notre association.</p>
+                    </article>
+                </div>
+                
+                <div class="text-center mt-lg">
+                    <p>
+                        Aucune compétence particulière n'est requise, juste de la bienveillance et de la motivation. 
+                        Nous formons tous nos bénévoles aux spécificités de l'autisme.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-banner">
+            <div class="container">
+                <h2>Des questions ?</h2>
+                <p>
+                    N'hésitez pas à nous contacter pour en savoir plus 
+                    sur l'adhésion ou le bénévolat.
+                </p>
+                <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-text">Les Ailes Bleues</div>
+                    <p>Association loi 1901 dédiée à l'accompagnement des enfants autistes et de leurs familles.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="association.html">L'Association</a></li>
+                        <li><a href="actions.html">Nos Actions</a></li>
+                        <li><a href="temoignages.html">Témoignages</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Rejoignez-nous</h4>
+                    <ul class="footer-links">
+                        <li><a href="adhesion.html">Devenir membre</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>12 rue des Papillons, 75011 Paris</p>
+                    <p>01 23 45 67 89</p>
+                    <p>contact@lesailesbleues.fr</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Les Ailes Bleues. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+

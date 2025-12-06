@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8EC5FC"/>
+      <stop offset="100%" style="stop-color:#D7EDFF"/>
+    </linearGradient>
+    <linearGradient id="grassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#A8D8EA"/>
+      <stop offset="100%" style="stop-color:#8EC5FC"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Ciel -->
+  <rect width="400" height="300" fill="url(#skyGrad)"/>
+  
+  <!-- Soleil -->
+  <circle cx="350" cy="50" r="35" fill="#FFE5D9" opacity="0.8"/>
+  
+  <!-- Nuages -->
+  <ellipse cx="80" cy="60" rx="35" ry="18" fill="#fff" opacity="0.8"/>
+  <ellipse cx="110" cy="55" rx="25" ry="15" fill="#fff" opacity="0.8"/>
+  <ellipse cx="250" cy="45" rx="30" ry="15" fill="#fff" opacity="0.7"/>
+  
+  <!-- Montagnes au fond -->
+  <path d="M0 200 L80 120 L160 200 Z" fill="#A8D8EA" opacity="0.5"/>
+  <path d="M100 200 L200 100 L300 200 Z" fill="#A8D8EA" opacity="0.6"/>
+  <path d="M250 200 L350 130 L400 180 L400 200 Z" fill="#A8D8EA" opacity="0.5"/>
+  
+  <!-- Sol -->
+  <ellipse cx="200" cy="280" rx="220" ry="50" fill="url(#grassGrad)" opacity="0.7"/>
+  
+  <!-- Arbres -->
+  <rect x="60" y="200" width="15" height="60" fill="#D4A574"/>
+  <circle cx="67" cy="180" r="35" fill="#8EC5FC" opacity="0.7"/>
+  <circle cx="50" cy="195" r="25" fill="#8EC5FC" opacity="0.6"/>
+  <circle cx="85" cy="190" r="28" fill="#8EC5FC" opacity="0.6"/>
+  
+  <rect x="320" y="210" width="12" height="50" fill="#D4A574"/>
+  <circle cx="326" cy="190" r="30" fill="#A8D8EA" opacity="0.7"/>
+  <circle cx="310" cy="200" r="22" fill="#A8D8EA" opacity="0.6"/>
+  <circle cx="342" cy="195" r="25" fill="#A8D8EA" opacity="0.6"/>
+  
+  <!-- Enfant 1 -->
+  <circle cx="150" cy="210" r="20" fill="#FFE5D9"/>
+  <ellipse cx="150" cy="255" rx="15" ry="25" fill="#8EC5FC"/>
+  <circle cx="144" cy="206" r="3" fill="#4A90B8"/>
+  <circle cx="156" cy="206" r="3" fill="#4A90B8"/>
+  <path d="M145 217 Q150 221 155 217" stroke="#4A90B8" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="150" cy="192" rx="15" ry="6" fill="#5A4A3A"/>
+  
+  <!-- Enfant 2 -->
+  <circle cx="220" cy="205" r="22" fill="#FFE5D9"/>
+  <ellipse cx="220" cy="252" rx="16" ry="28" fill="#FFE5D9"/>
+  <circle cx="213" cy="200" r="3" fill="#4A90B8"/>
+  <circle cx="227" cy="200" r="3" fill="#4A90B8"/>
+  <path d="M213 212 Q220 217 227 212" stroke="#4A90B8" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M200 190 Q220 175 240 190" fill="#D4A574"/>
+  
+  <!-- Papillon -->
+  <g transform="translate(180, 150)">
+    <ellipse cx="-8" cy="0" rx="10" ry="6" fill="#FFE5D9" opacity="0.8"/>
+    <ellipse cx="8" cy="0" rx="10" ry="6" fill="#FFE5D9" opacity="0.8"/>
+    <ellipse cx="0" cy="0" rx="2" ry="5" fill="#4A90B8"/>
+  </g>
+  
+  <!-- Fleurs -->
+  <circle cx="100" cy="265" r="6" fill="#FFE5D9"/>
+  <circle cx="280" cy="260" r="5" fill="#8EC5FC"/>
+  <circle cx="180" cy="270" r="4" fill="#A8D8EA"/>
+</svg>
+
+

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez l'histoire, les valeurs et l'équipe de l'association Les Ailes Bleues, engagée auprès des enfants autistes depuis 2015.">
+    <title>L'Association | Les Ailes Bleues</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="https://cdn.helloasso.com/img/photos/adhesions/croppedimage-82db480dd5094182ae85bdc3c0637ba8.png?resize=fill:200:80" alt="Logo Les Ailes Bleues">
+                    <div class="logo-text">
+                        Les Ailes Bleues
+                        <span>Ensemble, autrement</span>
+                    </div>
+                </a>
+                
+                <button class="nav-toggle" aria-label="Menu de navigation" aria-expanded="false" onclick="document.querySelector('.nav-menu').classList.toggle('active'); this.classList.toggle('active'); this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') === 'false' ? 'true' : 'false')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="association.html" class="active">L'Association</a></li>
+                        <li><a href="actions.html">Nos Actions</a></li>
+                        <li><a href="temoignages.html">Témoignages</a></li>
+                        <li><a href="adhesion.html">Rejoindre</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Fil d'Ariane">
+                <a href="index.html">Accueil</a>
+                <span aria-hidden="true">›</span>
+                <span aria-current="page">L'Association</span>
+            </nav>
+            <h1>Notre Association</h1>
+            <p class="lead">
+                Depuis 2015, Les Ailes Bleues s'engage pour offrir un accompagnement 
+                chaleureux et adapté aux enfants autistes et à leurs familles.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Section Histoire -->
+        <section class="section">
+            <div class="container">
+                <div class="intro-section">
+                    <h2>Notre Histoire</h2>
+                    <p class="lead">
+                        Une aventure humaine née de la volonté de créer un espace bienveillant 
+                        pour les familles touchées par l'autisme.
+                    </p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-year">2015</span>
+                        <h3>La naissance d'un rêve</h3>
+                        <p>
+                            Sophie Martin et Marc Dupont, tous deux parents d'enfants autistes, 
+                            fondent Les Ailes Bleues. Leur objectif : créer un lieu où les familles 
+                            peuvent se retrouver, partager et s'entraider sans jugement.
+                        </p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <span class="timeline-year">2017</span>
+                        <h3>Premier local et premières activités</h3>
+                        <p>
+                            L'association s'installe dans ses premiers locaux et lance ses premiers 
+                            ateliers créatifs et sensoriels. Les familles affluent et une vraie 
+                            communauté commence à se former.
+                        </p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <span class="timeline-year">2019</span>
+                        <h3>Reconnaissance et partenariats</h3>
+                        <p>
+                            Les Ailes Bleues obtient l'agrément d'intérêt général et noue des partenariats 
+                            avec des professionnels de santé, des écoles et des institutions culturelles.
+                        </p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <span class="timeline-year">2021</span>
+                        <h3>Adaptation et résilience</h3>
+                        <p>
+                            Face aux défis de la pandémie, l'association développe des activités 
+                            en ligne et un accompagnement à distance pour maintenir le lien 
+                            avec les familles.
+                        </p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <span class="timeline-year">2024</span>
+                        <h3>Aujourd'hui et demain</h3>
+                        <p>
+                            Forte de plus de 150 familles accompagnées et 45 bénévoles, 
+                            l'association continue de grandir et de diversifier ses actions 
+                            pour répondre toujours mieux aux besoins des familles.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Valeurs -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="intro-section">
+                    <h2>Nos Valeurs</h2>
+                    <p class="lead">
+                        Des principes fondamentaux qui guident chacune de nos actions 
+                        et nous permettent d'offrir un accompagnement de qualité.
+                    </p>
+                </div>
+                
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </div>
+                        <h3>Bienveillance</h3>
+                        <p>
+                            Chaque enfant est accueilli tel qu'il est, avec ses forces 
+                            et ses particularités. Nous cultivons un regard positif 
+                            et encourageant.
+                        </p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                            </svg>
+                        </div>
+                        <h3>Respect</h3>
+                        <p>
+                            Nous respectons les rythmes, les besoins et les choix 
+                            de chaque famille. L'écoute active est au cœur 
+                            de notre approche.
+                        </p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Solidarité</h3>
+                        <p>
+                            L'entraide entre familles est notre force. Ensemble, 
+                            nous partageons nos expériences et nous soutenons 
+                            dans les moments difficiles.
+                        </p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Excellence</h3>
+                        <p>
+                            Nous nous formons continuellement pour offrir 
+                            un accompagnement de qualité, adapté aux dernières 
+                            connaissances sur l'autisme.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Objectifs -->
+        <section class="section">
+            <div class="container">
+                <div class="intro-section">
+                    <h2>Nos Objectifs</h2>
+                    <p class="lead">
+                        Des missions concrètes pour améliorer le quotidien 
+                        des enfants autistes et de leurs familles.
+                    </p>
+                </div>
+                
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>🌟 Favoriser l'épanouissement</h3>
+                        <p>
+                            Proposer des activités adaptées qui permettent à chaque enfant 
+                            de développer ses compétences, de s'exprimer et de prendre confiance 
+                            en lui dans un environnement sécurisant.
+                        </p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>🤝 Soutenir les familles</h3>
+                        <p>
+                            Offrir aux parents des espaces d'écoute, de partage et de répit. 
+                            Les accompagner dans leurs démarches et leur fournir des ressources 
+                            utiles au quotidien.
+                        </p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>📢 Sensibiliser la société</h3>
+                        <p>
+                            Contribuer à une meilleure compréhension de l'autisme auprès 
+                            du grand public, des professionnels et des institutions 
+                            pour favoriser l'inclusion.
+                        </p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>🔗 Créer du lien social</h3>
+                        <p>
+                            Rompre l'isolement des familles en créant une communauté solidaire 
+                            où chacun peut trouver sa place et tisser des liens d'amitié durables.
+                        </p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>💡 Innover</h3>
+                        <p>
+                            Développer de nouvelles approches et de nouveaux programmes 
+                            en s'appuyant sur les retours des familles et les avancées 
+                            de la recherche sur l'autisme.
+                        </p>
+                    </article>
+                    
+                    <article class="card">
+                        <h3>🏛️ Défendre les droits</h3>
+                        <p>
+                            Porter la voix des familles auprès des pouvoirs publics 
+                            et participer aux réflexions sur les politiques d'accompagnement 
+                            des personnes autistes.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Équipe -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="intro-section">
+                    <h2>Notre Équipe</h2>
+                    <p class="lead">
+                        Des personnes engagées et passionnées qui font vivre 
+                        l'association au quotidien.
+                    </p>
+                </div>
+                
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="assets/img/team-sophie.svg" alt="Portrait de Sophie Martin" class="team-member-photo">
+                        <h4>Sophie Martin</h4>
+                        <p class="role">Présidente & Co-fondatrice</p>
+                        <p>Maman de Lucas, 12 ans. Éducatrice spécialisée de formation.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <img src="assets/img/team-marc.svg" alt="Portrait de Marc Dupont" class="team-member-photo">
+                        <h4>Marc Dupont</h4>
+                        <p class="role">Vice-président & Co-fondateur</p>
+                        <p>Papa d'Emma, 10 ans. Psychologue et formateur.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <img src="assets/img/team-camille.svg" alt="Portrait de Camille Leroy" class="team-member-photo">
+                        <h4>Camille Leroy</h4>
+                        <p class="role">Coordinatrice des activités</p>
+                        <p>Animatrice socio-culturelle avec 8 ans d'expérience auprès d'enfants à besoins spécifiques.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <img src="assets/img/team-thomas.svg" alt="Portrait de Thomas Bernard" class="team-member-photo">
+                        <h4>Thomas Bernard</h4>
+                        <p class="role">Trésorier</p>
+                        <p>Expert-comptable. Oncle d'un enfant autiste, engagé depuis 2018.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <img src="assets/img/team-aisha.svg" alt="Portrait d'Aïsha Ndiaye" class="team-member-photo">
+                        <h4>Aïsha Ndiaye</h4>
+                        <p class="role">Responsable bénévoles</p>
+                        <p>Maman de Youssef, 8 ans. Ancienne enseignante, pilier de l'association.</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <img src="assets/img/team-julien.svg" alt="Portrait de Julien Petit" class="team-member-photo">
+                        <h4>Julien Petit</h4>
+                        <p class="role">Animateur ateliers créatifs</p>
+                        <p>Art-thérapeute diplômé. Apporte sa créativité et sa douceur depuis 2020.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-banner">
+            <div class="container">
+                <h2>Rejoignez notre aventure</h2>
+                <p>
+                    Vous partagez nos valeurs ? Venez enrichir notre équipe 
+                    de votre énergie et de vos compétences.
+                </p>
+                <a href="adhesion.html" class="btn btn-primary">Devenir bénévole</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-text">
+                        Les Ailes Bleues
+                    </div>
+                    <p>
+                        Association loi 1901 dédiée à l'accompagnement des enfants autistes 
+                        et de leurs familles. Ensemble, construisons un monde plus inclusif.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="association.html">L'Association</a></li>
+                        <li><a href="actions.html">Nos Actions</a></li>
+                        <li><a href="temoignages.html">Témoignages</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Rejoignez-nous</h4>
+                    <ul class="footer-links">
+                        <li><a href="adhesion.html">Devenir membre</a></li>
+                        <li><a href="adhesion.html#benevole">Devenir bénévole</a></li>
+                        <li><a href="contact.html">Faire un don</a></li>
+                        <li><a href="contact.html">Partenariats</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        12 rue des Papillons, 75011 Paris
+                    </p>
+                    <p>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        01 23 45 67 89
+                    </p>
+                    <p>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        contact@lesailesbleues.fr
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Les Ailes Bleues. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+

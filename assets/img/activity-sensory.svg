@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="sensoryBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D7EDFF"/>
+      <stop offset="100%" style="stop-color:#A8D8EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sensoryBg)"/>
+  
+  <!-- Bac sensoriel -->
+  <rect x="80" y="150" width="240" height="100" fill="#4A90B8" rx="10"/>
+  <rect x="90" y="160" width="220" height="80" fill="#8EC5FC" rx="8"/>
+  
+  <!-- Balles colorées dans le bac -->
+  <circle cx="120" cy="190" r="15" fill="#FFE5D9" opacity="0.9"/>
+  <circle cx="155" cy="200" r="12" fill="#D7EDFF"/>
+  <circle cx="190" cy="185" r="18" fill="#A8D8EA" opacity="0.8"/>
+  <circle cx="230" cy="195" r="14" fill="#FFE5D9"/>
+  <circle cx="265" cy="190" r="16" fill="#8EC5FC"/>
+  <circle cx="140" cy="215" r="10" fill="#D7EDFF"/>
+  <circle cx="200" cy="220" r="13" fill="#FFE5D9" opacity="0.9"/>
+  <circle cx="250" cy="215" r="11" fill="#A8D8EA"/>
+  
+  <!-- Enfant jouant -->
+  <circle cx="200" cy="100" r="30" fill="#FFE5D9"/>
+  <ellipse cx="200" cy="145" rx="22" ry="15" fill="#D7EDFF"/>
+  <circle cx="190" cy="95" r="4" fill="#4A90B8"/>
+  <circle cx="210" cy="95" r="4" fill="#4A90B8"/>
+  <path d="M190 110 Q200 118 210 110" stroke="#4A90B8" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <ellipse cx="200" cy="72" rx="22" ry="10" fill="#8B6914"/>
+  
+  <!-- Bras -->
+  <path d="M175 140 Q160 160 150 175" stroke="#FFE5D9" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M225 140 Q240 160 250 175" stroke="#FFE5D9" stroke-width="14" fill="none" stroke-linecap="round"/>
+  
+  <!-- Éléments décoratifs flottants -->
+  <circle cx="60" cy="80" r="20" fill="#FFE5D9" opacity="0.4"/>
+  <circle cx="340" cy="60" r="25" fill="#A8D8EA" opacity="0.4"/>
+  <circle cx="50" cy="200" r="15" fill="#8EC5FC" opacity="0.3"/>
+  <circle cx="350" cy="180" r="18" fill="#D7EDFF" opacity="0.4"/>
+  
+  <!-- Petites étoiles -->
+  <circle cx="100" cy="50" r="4" fill="#fff" opacity="0.7"/>
+  <circle cx="300" cy="40" r="3" fill="#fff" opacity="0.6"/>
+  <circle cx="180" cy="35" r="3" fill="#fff" opacity="0.5"/>
+</svg>
+
+
